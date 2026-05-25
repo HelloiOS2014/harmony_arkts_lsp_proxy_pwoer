@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "arkts-lsp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "--package",
+        "arkts-lsp-proxy@latest",
+        "arkts-lsp-mcp"
+      ],
+      "env": {
+        "ARKTS_LSP_SYNC": "auto"
+      },
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}
